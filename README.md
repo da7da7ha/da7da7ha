@@ -44,7 +44,8 @@ Computer Science student at **ISIMM, Monastir** — building my future with code
 ## Let's Connect
 
 📧 **Email**: 
-- [ahmedsalhi27@tutamail.com](mailto:ahmedsalhi27@tutamail.com) 
+- [ahmedsalhi27@tutamail.com](mailto:ahmedsalhi27@tutamail.com)
+- [ahmedsalhi27@proton.me](mailto:ahmedsalhi27@proton.me)
 - [ahmed@ahmedsalhi.com](mailto:ahmed@ahmedsalhi.com) .
 
 📍 **Location**: Monastir, Tunisia 🇹🇳
