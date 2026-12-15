@@ -1,0 +1,91 @@
+{
+  "username": "da7da7ha",
+  "name": "Ahmed",
+  "role": "3rd year Software Engineering student who builds tools people actually use",
+  "location": "Monastir, Tunisia",
+  "about": [
+    { "hash": "", "message": "learning system design / this week", "date": "this week" },
+    { "hash": "", "message": "shipped athar-form / last month", "date": "last month" },
+    { "hash": "", "message": "started / 2023", "date": "2023" }
+  ],
+  "stack": [
+    "Linux",
+    "NixOS",
+    "Git",
+    "GitHub",
+    "TypeScript",
+    "Node.js",
+    "Python",
+    "C",
+    "React",
+    "Next.js",
+    "PostgreSQL",
+    "Docker",
+    "Tailwind CSS",
+    "Bash",
+    "Go",
+    "Rust"
+  ],
+  "projects": [
+    {
+      "name": "athar-form",
+      "repo": "da7da7ha/athar-form",
+      "description": "A form tool people actually use.",
+      "language": "TypeScript",
+      "tags": ["forms", "web"]
+    },
+    {
+      "name": "ATTENDLY-",
+      "repo": "da7da7ha/ATTENDLY-",
+      "description": "Attendance tracking made simple.",
+      "language": "TypeScript",
+      "tags": ["attendance", "productivity"]
+    },
+    {
+      "name": "ClassHub",
+      "repo": "da7da7ha/ClassHub",
+      "description": "A hub for class collaboration.",
+      "language": "TypeScript",
+      "tags": ["education", "collaboration"]
+    },
+    {
+      "name": "More on GitHub",
+      "repo": "da7da7ha",
+      "description": "More projects and experiments.",
+      "language": "Open Source",
+      "tags": ["explore", "repos"],
+      "isProfile": true
+    }
+  ],
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/da7da7ha", "icon": "github" },
+    { "label": "LinkedIn", "url": "https://linkedin.com/in/ahmed--salhi", "icon": "linkedin" },
+    { "label": "Instagram", "url": "https://instagram.com/ahmed_salhi06/", "icon": "instagram" },
+    { "label": "Email", "url": "mailto:ahmed@ahmedsalhi.com", "icon": "mail" }
+  ],
+  "accent": {
+    "name": "red",
+    "light": {
+      "bg": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "empty": "#F1E2DD",
+      "l1": "#F7C6BF",
+      "l2": "#F08A80",
+      "l3": "#E1141A",
+      "l4": "#9A0B10"
+    },
+    "dark": {
+      "bg": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "empty": "#24100F",
+      "l1": "#5A0D12",
+      "l2": "#9A1218",
+      "l3": "#E1141A",
+      "l4": "#FF5A5E"
+    }
+  }
+}
