@@ -1,107 +1,22 @@
-<div align="center">
+# Hello, I'm Ahmed
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/header-light.svg" />
-  <img alt="Ahmed profile header" src="./profile/cards/header-light.svg" width="100%" />
-</picture>
+3rd year Software Engineering student at **ISIMM, Monastir**. 
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/about-light.svg" />
-  <img alt="About Ahmed - git log style bio" src="./profile/cards/about-light.svg" width="100%" />
-</picture>
+I use Linux (NixOS), I love open source, and I care about security.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stack-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/stack-light.svg" />
-  <img alt="Tech stack" src="./profile/cards/stack-light.svg" width="100%" />
-</picture>
+---
 
-<p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/stats-light.svg" />
-  <img alt="GitHub stats" src="./profile/cards/stats-light.svg" width="49%" />
-</picture>
- 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/languages-light.svg" />
-  <img alt="Top languages" src="./profile/cards/languages-light.svg" width="49%" />
-</picture>
+### Stats :
+
+<p align="center">
+ <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=da7da7ha&show_icons=true&hide_border=true&bg_color=6E1F2B&title_color=F0EEE6&text_color=F0EEE6&icon_color=F2C078&rank_icon=github&custom_title=My%20Stats" />
+  <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=da7da7ha&layout=compact&hide_border=true&bg_color=6E1F2B&title_color=F0EEE6&text_color=F0EEE6" />
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/streak-light.svg" />
-  <img alt="Contribution streak and activity graph" src="./profile/cards/streak-light.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/da7da7ha/da7da7ha/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/da7da7ha/da7da7ha/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/da7da7ha/da7da7ha/output/github-snake.svg" />
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/projects-heading-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/projects-heading-light.svg" />
-  <img alt="Featured projects" src="./profile/cards/projects-heading-light.svg" width="100%" />
-</picture>
-
-<p>
-<a href="https://github.com/da7da7ha/athar-form"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-1-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-1-light.svg" />
-  <img alt="Project: athar-form" src="./profile/cards/project-1-light.svg" width="49%" />
-</picture></a>
- 
-<a href="https://github.com/da7da7ha/ATTENDLY-"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-2-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-2-light.svg" />
-  <img alt="Project: ATTENDLY-" src="./profile/cards/project-2-light.svg" width="49%" />
-</picture></a>
-</p>
-
-<p>
-<a href="https://github.com/da7da7ha/ClassHub"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-3-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-3-light.svg" />
-  <img alt="Project: ClassHub" src="./profile/cards/project-3-light.svg" width="49%" />
-</picture></a>
- 
-<a href="https://github.com/da7da7ha"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-4-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-4-light.svg" />
-  <img alt="Project: More on GitHub" src="./profile/cards/project-4-light.svg" width="49%" />
-</picture></a>
-</p>
-
-<p>
-<a href="https://github.com/da7da7ha"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-1-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-1-light.svg" />
-  <img alt="GitHub" src="./profile/cards/link-1-light.svg" width="23%" />
-</picture></a>
- 
-<a href="https://linkedin.com/in/ahmed--salhi"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-2-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-2-light.svg" />
-  <img alt="LinkedIn" src="./profile/cards/link-2-light.svg" width="23%" />
-</picture></a>
- 
-<a href="https://instagram.com/ahmed_salhi06/"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-3-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-3-light.svg" />
-  <img alt="Instagram" src="./profile/cards/link-3-light.svg" width="23%" />
-</picture></a>
- 
-<a href="mailto:ahmed@ahmedsalhi.com"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-4-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-4-light.svg" />
-  <img alt="Email" src="./profile/cards/link-4-light.svg" width="23%" />
-</picture></a>
-</p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/footer-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/footer-light.svg" />
-  <img alt="Footer - git push origin main" src="./profile/cards/footer-light.svg" width="100%" />
-</picture>
-
-</div>
+*Learning in public — one commit at a time.*
