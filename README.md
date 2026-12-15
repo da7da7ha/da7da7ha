@@ -1,57 +1,17 @@
 # Hello, I'm Ahmed
 
-Computer Science student at **ISIMM, Monastir** — building my future with code, creativity, and conviction.
+3rd year Software Engineering student at **ISIMM, Monastir**. 
 
-[![Monastir, Tunisia](https://img.shields.io/badge/Monastir-Tunisia-006633?logo=tunisia&logoColor=white)](https://en.wikipedia.org/wiki/Monastir,_Tunisia)
-[![Email](https://img.shields.io/badge/Email-D74826?logo=gmail&logoColor=white)](mailto:ahmedsalhi27@tutamail.com)
-
----
-
-##  About Me
-
--  **Currently learning**: JavaScript, React, and AI fundamentals
--  **Goal**: Build my own web applications — with my own logic and code (no AI shortcuts)
--  **Creative side**: Drawing & painting — because code is art too
--  **Discipline**: Swimming & bodybuilding — mental strength for long coding sessions
-- 🇵🇸 **Values**: Justice, solidarity, and freedom for Palestine
+I use Linux (NixOS), I love open source, and I care about security.
 
 ---
 
-## Tech Stack
+## GitHub Stats
 
-### Web Development
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
-
-### Tools & OS
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
-![NixOS](https://img.shields.io/badge/NixOS-5277C3?logo=nixos&logoColor=white)
-
----
-
-##  Standing With Palestine 🇵🇸
-
-> *"Freedom is a right, not a privilege."*
+<p align="center">
+  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=da7da7ha&show_icons=true&hide_border=true&bg_color=6E1F2B&title_color=F0EEE6&text_color=F0EEE6&icon_color=F2C078" />
+  <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=da7da7ha&layout=compact&hide_border=true&bg_color=6E1F2B&title_color=F0EEE6&text_color=F0EEE6" />
+</p>
 
 
-[![Free Palestine](https://img.shields.io/badge/Free_Palestine-008C45?logo=palestine&logoColor=white)](https://en.wikipedia.org/wiki/State_of_Palestine)
-
----
-
-## Let's Connect
-
-📧 **Email**: 
-- [ahmedsalhi27@tutamail.com](mailto:ahmedsalhi27@tutamail.com)
-- [ahmedsalhi27@proton.me](mailto:ahmedsalhi27@proton.me)
-- [ahmed@ahmedsalhi.com](mailto:ahmed@ahmedsalhi.com) .
-
-📍 **Location**: Monastir, Tunisia 🇹🇳
-
----
-
-
-
-*Learning in public — one commit at a time *
+*Learning in public — one commit at a time.*
