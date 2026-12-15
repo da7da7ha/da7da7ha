@@ -442,18 +442,18 @@ async function renderHeader(themeName) {
   const letterW = 5, letterH = 7;
   const pxSize = 10, pxGap = 3;
   const nameStartX = gridX + gridW + 90;
-  const nameStartY = 110;
+  const nameStartY = 118;
   const nameCols = nameText.length * (letterW + 1) - 1;
   const nameRows = letterH;
   // background graph grid behind name (like contribution graph)
-  const bgCols = Math.max(nameCols + 8, 50);
-  const bgRows = nameRows + 6;
+  const bgCols = Math.max(nameCols + 4, 40);
+  const bgRows = nameRows + 4;
 
   // collect which bg cells are part of the name
   const nameCells = new Set();
   const nameCellList = [];
-  let cxOff = 4; // offset inside bg grid
-  const cyOff = 3;
+  let cxOff = 2; // offset inside bg grid
+  const cyOff = 2;
   for (let i=0;i<nameText.length;i++){
     const ch = nameText[i];
     const glyph = font5x7[ch] || font5x7[' '];
@@ -557,12 +557,12 @@ async function renderHeader(themeName) {
       const key = `${col},${row}`;
       if (nameCells.has(key)) continue;
       const r = pseudo(col,row);
-      const level = r < 0.45 ? 0 : r < 0.65 ? 1 : r < 0.8 ? 2 : r < 0.92 ? 1 : 0;
+      const level = r < 0.55 ? 0 : r < 0.72 ? 1 : r < 0.86 ? 2 : r < 0.95 ? 1 : 0;
       const fill = [p.empty,p.l1,p.l2,p.l3,p.l4][level];
       const ox = col*(pxSize+pxGap);
       const oy = row*(pxSize+pxGap);
       const delay = (r*0.6).toFixed(2);
-      body += `<rect x="${ox}" y="${oy}" width="${pxSize}" height="${pxSize}" rx="2" fill="${fill}" opacity="${level===0?0.35:0.55}" style="animation:pop 12s ease-out ${delay}s infinite;transform-origin:${ox+pxSize/2}px ${oy+pxSize/2}px"/>`;
+      body += `<rect x="${ox}" y="${oy}" width="${pxSize}" height="${pxSize}" rx="2" fill="${fill}" opacity="${level===0?0.18:0.28}" style="animation:pop 12s ease-out ${delay}s infinite;transform-origin:${ox+pxSize/2}px ${oy+pxSize/2}px"/>`;
     }
   }
   // name squares (lit up)
